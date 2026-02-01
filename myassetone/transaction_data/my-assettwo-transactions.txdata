@@ -1,0 +1,44 @@
+[
+    {
+        "transactionName": "myAssettwoExists",
+        "transactionLabel": "A test myAssettwoExists transaction",
+        "arguments": [
+            "001"
+        ],
+        "transientData": {}
+    },
+    {
+        "transactionName": "createMyAssettwo",
+        "transactionLabel": "A test createMyAssettwo transaction",
+        "arguments": [
+            "001",
+            "some value"
+        ],
+        "transientData": {}
+    },
+    {
+        "transactionName": "readMyAssettwo",
+        "transactionLabel": "A test readMyAssettwo transaction",
+        "arguments": [
+            "001"
+        ],
+        "transientData": {}
+    },
+    {
+        "transactionName": "updateMyAssettwo",
+        "transactionLabel": "A test updateMyAssettwo transaction",
+        "arguments": [
+            "001",
+            "some other value"
+        ],
+        "transientData": {}
+    },
+    {
+        "transactionName": "deleteMyAssettwo",
+        "transactionLabel": "A test deleteMyAssettwo transaction",
+        "arguments": [
+            "001"
+        ],
+        "transientData": {}
+    }
+]

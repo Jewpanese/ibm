@@ -1,0 +1,44 @@
+[
+    {
+        "transactionName": "myAssetoneExists",
+        "transactionLabel": "A test myAssetoneExists transaction",
+        "arguments": [
+            "001"
+        ],
+        "transientData": {}
+    },
+    {
+        "transactionName": "createMyAssetone",
+        "transactionLabel": "A test createMyAssetone transaction",
+        "arguments": [
+            "001",
+            "some value"
+        ],
+        "transientData": {}
+    },
+    {
+        "transactionName": "readMyAssetone",
+        "transactionLabel": "A test readMyAssetone transaction",
+        "arguments": [
+            "001"
+        ],
+        "transientData": {}
+    },
+    {
+        "transactionName": "updateMyAssetone",
+        "transactionLabel": "A test updateMyAssetone transaction",
+        "arguments": [
+            "001",
+            "some other value"
+        ],
+        "transientData": {}
+    },
+    {
+        "transactionName": "deleteMyAssetone",
+        "transactionLabel": "A test deleteMyAssetone transaction",
+        "arguments": [
+            "001"
+        ],
+        "transientData": {}
+    }
+]
